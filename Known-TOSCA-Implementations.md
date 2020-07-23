@@ -89,6 +89,9 @@ Heat Translator: https://pypi.python.org/pypi/heat-translator
 # SeaClouds
 Open, Multi-Cloud Management: https://seaclouds-project.eu
 
+# TOSCA Mini-IDE
+Powered by Puccini running entirely within a browser as WebAssembly: https://web.puccini.cloud/
+
 # TosKer
 Open-source framework for deploying and managing TOSCA applications with Docker.
 Engine for deploying and managing applications: https://github.com/di-unipi-socc/tosker

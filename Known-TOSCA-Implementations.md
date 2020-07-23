@@ -77,7 +77,7 @@ Parser: https://wiki.opnfv.org/display/parser/Parser
 Policy: https://wiki.opnfv.org/display/domino/Policy+in+Tosca
 
 # Puccini
-Deliberately stateless cloud topology management and deployment tools for Kubernetes and TOSCA: https://github.com/tliron/puccin
+Deliberately stateless cloud topology management and deployment tools for Kubernetes and TOSCA: https://puccini.cloud/
 
 # Python Packages for TOSCA
 standalone, reusable packages from OpenStack projects
@@ -94,6 +94,9 @@ Open-source framework for deploying and managing TOSCA applications with Docker.
 Engine for deploying and managing applications: https://github.com/di-unipi-socc/tosker
 
 Type system: https://di-unipi-socc.github.io/tosker-typesTool for completing TOSCA specifications with suitable Docker images: https://github.com/di-unipi-socc/toskeriser
+
+# Turandot
+Orchestrate and compose Kubernetes workloads using TOSCA: https://turandot.puccini.cloud/
 
 # Ubicity
 TOSCA Type Browser: https://ubicity.com/types.html

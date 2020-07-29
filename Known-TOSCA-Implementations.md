@@ -82,7 +82,7 @@ Parser: https://wiki.opnfv.org/display/parser/Parser
 Policy: https://wiki.opnfv.org/display/domino/Policy+in+Tosca
 
 # Puccini
-Deliberately stateless cloud topology management and deployment tools for Kubernetes and TOSCA: https://puccini.cloud/
+General-purpose stateless TOSCA parser and compiler: https://puccini.cloud/
 
 # Python Packages for TOSCA
 standalone, reusable packages from OpenStack projects

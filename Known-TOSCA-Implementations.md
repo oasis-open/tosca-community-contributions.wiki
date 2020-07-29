@@ -24,14 +24,19 @@ Model-driven continuous architecting for BigData deployment: https://github.com/
 # Eclipse Winery
 Eclipse Winery is a web-based environment to graphically model TOSCA topologies and plans managing these topologies: https://projects.eclipse.org/projects/soa.winery
 
+# Indigo
+Data/computing platform for CERN and other scientific communities: http://information-technology.web.cern.ch/about/projects/eu/indigo-datacloud
+
+# Itential
+Itential provides an abstracted and federated view of the data, processes, and logic from integrated systems, enabling a single pane of glass across your entire network and management tools for simplifying automation across your organization.
+
+Easily consume, transform, and federate any data or modeling language (YANG, YAML, JSON, and TOSCA), into JSON Schema for easily managing data for automations. https://www.itential.com/products/automation-platform/
+
 # MSO4SC HPC
 Cloudify plugin, and DSL definition, to orchestrate and mange applications in HPC environments.
 Cloudify-HPC-Plugin: https://github.com/MSO4SC/cloudify-hpc-plugin
 
 How use TOSCA in HPC: http://doc.mso4sc.eu/infrastructure/latest/components/orchestrator/tosca/README.html
-
-# Indigo
-Data/computing platform for CERN and other scientific communities: http://information-technology.web.cern.ch/about/projects/eu/indigo-datacloud
 
 # ONAP
 JTOSCA parser for SDC component: https://gerrit.onap.org/r/admin/repos/sdc%2Fjtosca TOSCA Task Force: https://wiki.onap.org/display/DW/TOSCA+Task+Force

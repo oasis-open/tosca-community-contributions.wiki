@@ -1,8 +1,6 @@
-NOTE: The Following is a list of known TOSCA implementations that have been brought to the attention of the OASIS TOSCA Technical Committee.
+The Following is a list of known TOSCA implementations that have been brought to the attention of the [OASIS TOSCA Technical Committee](https://www.oasis-open.org/committees/tosca/). The TOSCA TC in no way endorses these implementations nor does it make any statement as to the suitability, quality, availability or level of conformance to the TOSCA Specification or Test Cases. This list is provided as a convenience for OASIS TC Members and parties interested in the adoption of TOSCA.
 
-The TOSCA TC in no way endorses these implementations nor does it make any statement as to the suitability, quality, availability or level of conformance to the TOSCA Specification or Test Cases.
-
-This list is provided as a convenience for OASIS TC Members and parties interested in the adoption of TOSCA.
+Feel free to edit the list. Please keep the list in alphabetical order and conform to the style!
 
 # [alien4cloud](http://alien4cloud.github.io)
 Topology, Type, and LCM Design
@@ -72,11 +70,11 @@ General-purpose stateless TOSCA parser and compiler
 # [RADON](http://radon-h2020.eu/)
 Serverless and FaaS Research Project with TOSCA as a centerstage IaC format
 
-# [SODALITE](https://cordis.europa.eu/project/rcn/220259/factsheet/en)
-Research Project over software-defined, high-performance, cloud infrastructures featuring TOSCA
-
 # [SeaClouds](http://www.seaclouds-project.eu/)
 Open, Multi-Cloud Management
+
+# [SODALITE](https://cordis.europa.eu/project/rcn/220259/factsheet/en)
+Research Project over software-defined, high-performance, cloud infrastructures featuring TOSCA
 
 # [TosKer](https://github.com/di-unipi-socc/tosker)
 Open-source framework for deploying and managing TOSCA applications with Docker

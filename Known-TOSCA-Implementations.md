@@ -86,8 +86,8 @@ Open-source framework for deploying and managing TOSCA applications with Docker
 
 * [TosKerizer](https://github.com/di-unipi-socc/toskeriser)
 
-# Turandot
-Orchestrate and compose Kubernetes workloads using TOSCA: https://turandot.puccini.cloud/
+# [Turandot](https://turandot.puccini.cloud/)
+Orchestrate and compose Kubernetes workloads using TOSCA (based on [Puccini](https://puccini.cloud/))
 
 # [Ubicity](https://ubicity.com/products.html)
 Pure TOSCA-based orchestrator for cloud applications and NFV

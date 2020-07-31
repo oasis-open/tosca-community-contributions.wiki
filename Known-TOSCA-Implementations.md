@@ -13,7 +13,7 @@ Multi-cloud orchestration, e.g. Amazon, Azure, VMware, OpenStack
 # [CELAR](https://github.com/CELAR/c-Eclipse)
 The CELAR project is an initiative specifically focused on multi-cloud elasticity provisioning
 
-# [Cloudify](http://getcloudify.org)
+# [Cloudify](https://cloudify.co/)
 Application Lifecycle Orchestration and Management (TOSCA-inspired dialect)
 
 # [DICER](https://github.com/DICERs/DICER)
@@ -26,7 +26,7 @@ Eclipse Winery is a web-based environment to graphically model TOSCA topologies 
 Data/computing platform for CERN and other scientific communities
 
 # [Itential](https://www.itential.com/products/automation-platform/)
-Itential provides an abstracted and federated view of the data, processes, and logic from integrated systems, enabling a single pane of glass across your entire network and management tools for simplifying automation across your organization. Easily consume, transform, and federate any data or modeling language (YANG, YAML, JSON, and TOSCA), into JSON Schema for easily managing data for automations.
+Easily consume, transform, and federate any data or modeling language (YANG, YAML, JSON, and TOSCA), into JSON Schema for easily managing data for automations
 
 # [MSO4SC HPC](https://github.com/MSO4SC/cloudify-hpc-plugin)
 Cloudify plugin, and DSL definition, to orchestrate and mange applications in HPC environments
@@ -38,9 +38,6 @@ ONAP is a comprehensive platform for orchestration, management, and automation o
 
 * [JTOSCA parser](https://gerrit.onap.org/r/admin/repos/sdc%2Fjtosca) for SDC component
 * [TOSCA Task Force](https://wiki.onap.org/display/DW/TOSCA+Task+Force)
-
-# [OPEN-O](https://www.open-o.org)
-Open source orchestration platform that enables telecommunications and cable operators to effectively deliver end-to-end services across Network Functions Virtualization (NFV) Infrastructure, as well as Software Defined Network (SDN) and legacy network services
 
 # [OpenBaton](https://openbaton.github.io/)
 Open Baton is a ETSI NFV compliant Management and Orchestration (MANO) Framework
@@ -61,12 +58,6 @@ Portal with runtime, repository, and other features based on 2013 XML-based TOSC
 # [Opera](https://github.com/xlab-si/xopera-opera)
 Opera aims to be a lightweight orchestrator compliant with OASIS TOSCA. The initial compliance is with the TOSCA Simple Profile YAML v1.2. It uses Red Hat Ansible Automation for interface implementation. 
 
-# [RADON](http://radon-h2020.eu/)
-Serverless and FaaS Research Project with TOSCA as a centerstage IaC format
-
-# [SODALITE](https://cordis.europa.eu/project/rcn/220259/factsheet/en)
-Research Project over software-defined, high-performance, cloud infrastructures featuring TOSCA
-
 # [OPNFV](https://www.opnfv.org/)
 OPNFV reduces time to integrate and deploy NFV infrastructure and onboard VNF/CNFs for those who supply components and those who operationalize these platforms
 
@@ -77,6 +68,12 @@ OPNFV reduces time to integrate and deploy NFV infrastructure and onboard VNF/CN
 General-purpose stateless TOSCA parser and compiler
 
 * [TOSCA Mini-IDE](https://web.puccini.cloud/) running entirely within a browser as WebAssembly
+
+# [RADON](http://radon-h2020.eu/)
+Serverless and FaaS Research Project with TOSCA as a centerstage IaC format
+
+# [SODALITE](https://cordis.europa.eu/project/rcn/220259/factsheet/en)
+Research Project over software-defined, high-performance, cloud infrastructures featuring TOSCA
 
 # [SeaClouds](http://www.seaclouds-project.eu/)
 Open, Multi-Cloud Management

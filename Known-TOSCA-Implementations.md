@@ -32,7 +32,7 @@ Cloudify plugin, and DSL definition, to orchestrate and mange applications in HP
 * [How to use TOSCA](http://doc.mso4sc.eu/infrastructure/latest/components/orchestrator/tosca/README.html)
 
 # [ONAP](https://www.onap.org/)
-ONAP is a comprehensive platform for orchestration, management, and automation of network and edge computing services for network operators, cloud providers, and enterprises. Real-time, policy-driven orchestration and automation of physical and virtual network functions enables rapid automation of new services and complete lifecycle management critical for 5G and next-generation networks.
+ONAP is a comprehensive platform for orchestration, management, and automation of network and edge computing services for network operators, cloud providers, and enterprises
 
 * [JTOSCA parser](https://gerrit.onap.org/r/admin/repos/sdc%2Fjtosca) for SDC component
 * [TOSCA Task Force](https://wiki.onap.org/display/DW/TOSCA+Task+Force)

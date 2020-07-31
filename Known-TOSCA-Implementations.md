@@ -54,7 +54,7 @@ OpenStack is a set of software components that provide common services for cloud
 Portal with runtime, repository, and other features based on 2013 XML-based TOSCA standard Cloud Applications
 
 # [Opera](https://github.com/xlab-si/xopera-opera)
-Opera aims to be a lightweight orchestrator compliant with OASIS TOSCA. The initial compliance is with the TOSCA Simple Profile YAML v1.2. It uses Red Hat Ansible Automation for interface implementation. 
+Opera aims to be a lightweight orchestrator compliant with OASIS TOSCA
 
 # [OPNFV](https://www.opnfv.org/)
 OPNFV reduces time to integrate and deploy NFV infrastructure and onboard VNF/CNFs for those who supply components and those who operationalize these platforms

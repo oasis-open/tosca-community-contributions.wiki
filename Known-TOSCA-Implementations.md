@@ -87,5 +87,5 @@ Orchestrate and compose Kubernetes workloads using TOSCA (based on [Puccini](htt
 # [Ubicity](https://ubicity.com/products.html)
 Pure TOSCA-based orchestrator for cloud applications and NFV
 
-* [TOSCA Type Browser](https://ubicity.com/types.html)
+* [TOSCA Type Browser](https://ubicity.com/profiles.html)
 * [TOSCA Validator](https://ubicity.com/validator.html)

@@ -2,7 +2,7 @@ The Following is a list of known TOSCA implementations that have been brought to
 
 Feel free to edit the list. Please keep the list in alphabetical order and conform to the style!
 
-# [alien4cloud](http://alien4cloud.github.io)
+# [Alien4Cloud](http://alien4cloud.github.io)
 Topology, Type, and LCM Design
 
 # [Apache AriaTosca](http://incubator.apache.org/projects/ariatosca.html)

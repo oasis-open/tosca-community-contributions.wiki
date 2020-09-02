@@ -3,7 +3,7 @@ The Following is a list of known TOSCA implementations that have been brought to
 Feel free to edit the list. Please keep the list in alphabetical order and conform to the style!
 
 # [Alien 4 Cloud](http://alien4cloud.github.io)
-Topology, Type, and LCM Design
+Topology, Type, and LCM Design (supports [Yorc](https://github.com/ystia/yorc) and [Cloudify](https://cloudify.co/))
 
 # [Apache AriaTosca](http://incubator.apache.org/projects/ariatosca.html)
 Multi-cloud orchestration, e.g. Amazon, Azure, VMware, OpenStack
@@ -89,3 +89,6 @@ Pure TOSCA-based orchestrator for cloud applications and NFV
 
 * [TOSCA Type Profile Browser](https://ubicity.com/profiles.html)
 * [TOSCA Validator](https://ubicity.com/validator.html)
+
+* [Yorc](https://github.com/ystia/yorc)
+Yorc is an hybrid cloud/HPC TOSCA orchestrator

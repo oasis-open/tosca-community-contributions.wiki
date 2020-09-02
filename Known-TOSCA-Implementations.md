@@ -37,7 +37,7 @@ ONAP is a comprehensive platform for orchestration, management, and automation o
 * [JTOSCA parser](https://gerrit.onap.org/r/admin/repos/sdc%2Fjtosca) for SDC component
 * [TOSCA Task Force](https://wiki.onap.org/display/DW/TOSCA+Task+Force)
 
-# [OpenBaton](https://openbaton.github.io/)
+# [Open Baton](https://openbaton.github.io/)
 Open Baton is a ETSI NFV compliant Management and Orchestration (MANO) Framework
 
 # [OpenStack](https://www.openstack.org/)

@@ -93,5 +93,5 @@ Pure TOSCA-based orchestrator for cloud applications and NFV
 * [TOSCA Type Profile Browser](https://ubicity.com/profiles.html)
 * [TOSCA Validator](https://ubicity.com/validator.html)
 
-* [Yorc](https://github.com/ystia/yorc)
+# [Yorc](https://github.com/ystia/yorc)
 Yorc is an hybrid cloud/HPC TOSCA orchestrator

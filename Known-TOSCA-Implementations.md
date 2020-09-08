@@ -5,6 +5,8 @@ Feel free to edit the list. Please keep the list in alphabetical order and confo
 # [Alien 4 Cloud](http://alien4cloud.github.io)
 Topology, Type, and LCM Design (supports [Yorc](https://github.com/ystia/yorc) and [Cloudify](https://cloudify.co/))
 
+* Powers [Open Telekom Cloud](https://open-telekom-cloud.com/en)'s [Cloud Topology Designer](https://designer.otc-service.com/) tool
+
 # [Apache AriaTosca](http://incubator.apache.org/projects/ariatosca.html)
 Multi-cloud orchestration, e.g. Amazon, Azure, VMware, OpenStack
 
@@ -52,9 +54,6 @@ OpenStack is a set of software components that provide common services for cloud
 * [Senlin Project](https://wiki.openstack.org/wiki/Senlin) (Clustering and Policy (on roadmap))
 * [Tacker Project](https://wiki.openstack.org/wiki/Tacker) (Network Function Virtualization)
 * [TOSCA Parser](https://wiki.openstack.org/wiki/TOSCA-Parser) ([Python package](https://pypi.python.org/pypi/tosca-parser))
-
-# [Open Telekom Cloud](https://open-telekom-cloud.com/en)
-The [Cloud Topology Designer](https://designer.otc-service.com/) tool is powered by [Alien 4 Cloud](http://alien4cloud.github.io) and [Yorc](https://github.com/ystia/yorc)
 
 # [OpenTOSCA](http://www.opentosca.org/)
 Portal with runtime, repository, and other features based on 2013 XML-based TOSCA standard Cloud Applications

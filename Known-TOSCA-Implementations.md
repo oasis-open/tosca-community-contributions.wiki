@@ -53,6 +53,9 @@ OpenStack is a set of software components that provide common services for cloud
 * [Tacker Project](https://wiki.openstack.org/wiki/Tacker) (Network Function Virtualization)
 * [TOSCA Parser](https://wiki.openstack.org/wiki/TOSCA-Parser) ([Python package](https://pypi.python.org/pypi/tosca-parser))
 
+# [Open Telekom Cloud](https://open-telekom-cloud.com/en)
+The [Cloud Topology Designer](https://designer.otc-service.com/) is powered by Alien 4 Cloud and Yorc
+
 # [OpenTOSCA](http://www.opentosca.org/)
 Portal with runtime, repository, and other features based on 2013 XML-based TOSCA standard Cloud Applications
 
@@ -94,4 +97,4 @@ Pure TOSCA-based orchestrator for cloud applications and NFV
 * [TOSCA Validator](https://ubicity.com/validator.html)
 
 # [Yorc](https://github.com/ystia/yorc)
-Yorc is an hybrid cloud/HPC TOSCA orchestrator
+Yorc is a hybrid cloud/HPC TOSCA orchestrator

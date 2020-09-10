@@ -13,8 +13,14 @@ Multi-cloud orchestration, e.g. Amazon, Azure, VMware, OpenStack
 # [CELAR](https://github.com/CELAR/c-Eclipse)
 The CELAR project is an initiative specifically focused on multi-cloud elasticity provisioning
 
+# [Cisco NSO](https://www.cisco.com/c/en/us/products/cloud-systems-management/network-services-orchestrator/index.html)
+NSO provides a robust bridge linking network automation and orchestration tools with the underlying physical and virtual infrastructure
+
 # [Cloudify](https://cloudify.co/)
 Application Lifecycle Orchestration and Management (TOSCA-inspired dialect)
+
+# [CPLANE.ai](https://cplaneai.com/)
+CPLANE's Orchestration Platform automates deployment, monitoring, failure recovery, and evolution of distributed hybrid cloud
 
 # [DICER](https://github.com/DICERs/DICER)
 Model-driven continuous architecting for BigData deployment

@@ -87,6 +87,9 @@ Open, Multi-Cloud Management
 # [SODALITE](https://cordis.europa.eu/project/rcn/220259/factsheet/en)
 Research Project over software-defined, high-performance, cloud infrastructures featuring TOSCA
 
+# [TOSCA toolbox](https://toscatoolbox.noprod-b.kmt.orange.com/)
+Generates UML and other diagrams from a TOSCA template 
+
 # [TosKer](https://github.com/di-unipi-socc/tosker)
 Open-source framework for deploying and managing TOSCA applications with Docker
 

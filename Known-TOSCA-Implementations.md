@@ -88,7 +88,9 @@ Open, Multi-Cloud Management
 Research Project over software-defined, high-performance, cloud infrastructures featuring TOSCA
 
 # [TOSCA toolbox](https://toscatoolbox.noprod-b.kmt.orange.com/)
-Generates UML and other diagrams from a TOSCA template 
+Generates UML and other diagrams from a TOSCA template, allow for syntax and type checking of TOSCA service templates.
+* [TOSCA toolbox Portal](https://toscatoolbox.noprod-b.kmt.orange.com/)
+* [TOSCA toolbox Github](https://github.com/Orange-OpenSource/Cloudnet-TOSCA-toolbox)
 
 # [TosKer](https://github.com/di-unipi-socc/tosker)
 Open-source framework for deploying and managing TOSCA applications with Docker

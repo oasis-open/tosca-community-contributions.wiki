@@ -89,7 +89,7 @@ Research Project over software-defined, high-performance, cloud infrastructures 
 
 # [TOSCA toolbox](https://toscatoolbox.noprod-b.kmt.orange.com/)
 Allows for syntax and type checking of TOSCA service templates and generates UML and other diagrams from a TOSCA template.
-* [TOSCA toolbox Portal](https://toscatoolbox.noprod-b.kmt.orange.com/)
+* [TOSCA toolbox Portal](https://toscatoolbox.orange.com/)
 * [TOSCA toolbox Github](https://github.com/Orange-OpenSource/Cloudnet-TOSCA-toolbox)
 
 # [TosKer](https://github.com/di-unipi-socc/tosker)

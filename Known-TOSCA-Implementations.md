@@ -8,6 +8,7 @@ Topology, Type, and LCM Design (supports [Yorc](https://github.com/ystia/yorc) a
 * Powers [Open Telekom Cloud](https://open-telekom-cloud.com/en)'s [Cloud Topology Designer](https://designer.otc-service.com/) tool
 
 # [Apache AriaTosca](http://incubator.apache.org/projects/ariatosca.html)
+The AriaTosca project retired on 2018-07-01
 Multi-cloud orchestration, e.g. Amazon, Azure, VMware, OpenStack
 
 # [CELAR](https://github.com/CELAR/c-Eclipse)

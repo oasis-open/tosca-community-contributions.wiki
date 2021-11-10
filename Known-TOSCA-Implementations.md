@@ -89,6 +89,10 @@ Open, Multi-Cloud Management
 # [SODALITE](https://cordis.europa.eu/project/rcn/220259/factsheet/en)
 Research Project over software-defined, high-performance, cloud infrastructures featuring TOSCA
 
+# [TORCH](https://github.com/unict-cclab/TORCH)
+
+A TOSCA-based orchestrator of multi-cloud resources
+
 # [TOSCA toolbox](https://toscatoolbox.noprod-b.kmt.orange.com/)
 Allows for syntax and type checking of TOSCA service templates and generates UML and other diagrams from a TOSCA template.
 * [TOSCA toolbox Portal](https://toscatoolbox.orange.com/)

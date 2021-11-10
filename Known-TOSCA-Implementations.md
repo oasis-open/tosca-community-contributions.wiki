@@ -30,7 +30,7 @@ Model-driven continuous architecting for BigData deployment
 # [Eclipse Winery](https://projects.eclipse.org/projects/soa.winery)
 Eclipse Winery is a web-based environment to graphically model TOSCA topologies and plans managing these topologies
 
-# [EnterperiseWeb](https://enterpriseweb.com/)
+# [EnterpriseWeb](https://enterpriseweb.com/)
 An application fabric that flexibly connects processes to people, capabilities and data sources to enable dynamically composable enterprises
 
 # [Indigo](http://information-technology.web.cern.ch/about/projects/eu/indigo-datacloud)

@@ -117,3 +117,10 @@ A command line TOSCA orchestrator that enables you to use Git to manage your Ans
 
 # [Yorc](https://github.com/ystia/yorc)
 Yorc is a hybrid cloud/HPC TOSCA orchestrator
+
+
+# [TOSCA Implementation Landscape](https://github.com/philippemerle/tosca-implementation-landscape)
+
+The following big picture comes from the [TOSCA Implementation Landscape](https://github.com/philippemerle/tosca-implementation-landscape) project.
+
+![TOSCA Implementation Landscape](https://raw.githubusercontent.com/philippemerle/tosca-implementation-landscape/main/TOSCA-Implementation-Landscape.png)

@@ -33,8 +33,8 @@ Eclipse Winery is a web-based environment to graphically model TOSCA topologies 
 # [EnterpriseWeb](https://enterpriseweb.com/)
 An application fabric that flexibly connects processes to people, capabilities and data sources to enable dynamically composable enterprises
 
-# [Indigo](http://information-technology.web.cern.ch/about/projects/eu/indigo-datacloud)
-Data/computing platform for CERN and other scientific communities
+# [INDIGO PaaS Orchestrator](https://github.com/indigo-dc/orchestrator)
+The INDIGO PaaS Orchestrator is a component of the PaaS layer that allows to instantiate resources on Cloud Management Frameworks (like OpenStack, OpenNebula, AWS, GCE, Azure, etc.), Mesos and Kubernetes clusters.
 
 # [Itential](https://www.itential.com/products/automation-platform/)
 Easily consume, transform, and federate any data or modeling language (YANG, YAML, JSON, and TOSCA), into JSON Schema for easily managing data for automations
@@ -118,6 +118,8 @@ A command line TOSCA orchestrator that enables you to use Git to manage your Ans
 # [Yorc](https://github.com/ystia/yorc)
 Yorc is a hybrid cloud/HPC TOSCA orchestrator
 
+# [Infrastructure Manager](https://github.com/grycap/im)
+Infrastructure Manager (IM) is a tool that deploys complex and customized virtual infrastructures on IaaS Cloud deployments (such as AWS, OpenStack, etc.).
 
 # [TOSCA Implementation Landscape](https://github.com/philippemerle/tosca-implementation-landscape)
 

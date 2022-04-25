@@ -44,6 +44,9 @@ Cloudify plugin, and DSL definition, to orchestrate and mange applications in HP
 
 * [How to use TOSCA](http://doc.mso4sc.eu/infrastructure/latest/components/orchestrator/tosca/README.html)
 
+# [oas2tosca](https://github.com/lauwers/oas2tosca)
+Convert OpenAPI or Swagger specification files to one or more TOSCA Profiles.
+
 # [ONAP](https://www.onap.org/)
 ONAP is a comprehensive platform for orchestration, management, and automation of network and edge computing services for network operators, cloud providers, and enterprises
 
@@ -114,6 +117,9 @@ Pure TOSCA-based orchestrator for cloud applications and NFV
 
 # [Unfurl](https://unfurl.run/)
 A command line TOSCA orchestrator that enables you to use Git to manage your Ansible and Terraform deployment infrastructure.
+
+# [yang2tosca](https://github.com/lauwers/yang2tosca)
+Convert YANG modules to TOSCA type definitions.
 
 # [Yorc](https://github.com/ystia/yorc)
 Yorc is a hybrid cloud/HPC TOSCA orchestrator

@@ -36,8 +36,14 @@ An application fabric that flexibly connects processes to people, capabilities a
 # [INDIGO PaaS Orchestrator](https://github.com/indigo-dc/orchestrator)
 The INDIGO PaaS Orchestrator is a component of the PaaS layer that allows to instantiate resources on Cloud Management Frameworks (like OpenStack, OpenNebula, AWS, GCE, Azure, etc.), Mesos and Kubernetes clusters.
 
+# [Infrastructure Manager](https://github.com/grycap/im)
+Infrastructure Manager (IM) is a tool that deploys complex and customized virtual infrastructures on IaaS Cloud deployments (such as AWS, OpenStack, etc.).
+
 # [Itential](https://www.itential.com/products/automation-platform/)
 Easily consume, transform, and federate any data or modeling language (YANG, YAML, JSON, and TOSCA), into JSON Schema for easily managing data for automations
+
+# [MiCADOscale](https://micado-scale.eu/)
+Designed to support more complex scaling rules and advanced security features. MiCADOscale is an open-source Dev-Ops framework to automatically deploy, scale, manage and monitor containerized microservices orchestrated by Kubernetes.
 
 # [MSO4SC HPC](https://github.com/MSO4SC/cloudify-hpc-plugin)
 Cloudify plugin, and DSL definition, to orchestrate and mange applications in HPC environments
@@ -96,6 +102,12 @@ Research Project over software-defined, high-performance, cloud infrastructures 
 
 A TOSCA-based orchestrator of multi-cloud resources
 
+# [TOSCA Implementation Landscape](https://github.com/philippemerle/tosca-implementation-landscape)
+
+The following big picture comes from the [TOSCA Implementation Landscape](https://github.com/philippemerle/tosca-implementation-landscape) project.
+
+![TOSCA Implementation Landscape](https://raw.githubusercontent.com/philippemerle/tosca-implementation-landscape/main/TOSCA-Implementation-Landscape.png)
+
 # [TOSCA toolbox](https://toscatoolbox.noprod-b.kmt.orange.com/)
 Allows for syntax and type checking of TOSCA service templates and generates UML and other diagrams from a TOSCA template.
 * [TOSCA toolbox Portal](https://toscatoolbox.orange.com/)
@@ -123,12 +135,3 @@ Convert YANG modules to TOSCA type definitions.
 
 # [Yorc](https://github.com/ystia/yorc)
 Yorc is a hybrid cloud/HPC TOSCA orchestrator
-
-# [Infrastructure Manager](https://github.com/grycap/im)
-Infrastructure Manager (IM) is a tool that deploys complex and customized virtual infrastructures on IaaS Cloud deployments (such as AWS, OpenStack, etc.).
-
-# [TOSCA Implementation Landscape](https://github.com/philippemerle/tosca-implementation-landscape)
-
-The following big picture comes from the [TOSCA Implementation Landscape](https://github.com/philippemerle/tosca-implementation-landscape) project.
-
-![TOSCA Implementation Landscape](https://raw.githubusercontent.com/philippemerle/tosca-implementation-landscape/main/TOSCA-Implementation-Landscape.png)

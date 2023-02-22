@@ -7,6 +7,9 @@ Topology, Type, and LCM Design (supports [Yorc](https://github.com/ystia/yorc) a
 
 * Powers [Open Telekom Cloud](https://open-telekom-cloud.com/en)'s [Cloud Topology Designer](https://designer.otc-service.com/) tool
 
+# [Amazon Telco Network Builder](https://aws.amazon.com/tnb)
+Automates the deployment and management of telco networks on AWS. 
+
 # [Apache AriaTosca](http://incubator.apache.org/projects/ariatosca.html)
 The AriaTosca project retired on 2018-07-01
 

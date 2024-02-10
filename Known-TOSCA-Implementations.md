@@ -81,7 +81,7 @@ OpenStack is a set of software components that provide common services for cloud
 # [OpenTOSCA](http://www.opentosca.org/)
 Portal with runtime, repository, and other features mostly based on 2013 XML-based TOSCA standard Cloud Applications
 
-* [OpenTOSCA Container](https://github.com/OpenTOSCA/container) (TOSCA 1.0 orchestrator).
+* [OpenTOSCA Container](https://github.com/OpenTOSCA/container) (TOSCA 1.0 orchestrator)
 * [OpenTOSCA Vintner](https://github.com/OpenTOSCA/opentosca-vintner) (TOSCA 1.3 preprocessing and management layer)
 
 # [Opera](https://github.com/xlab-si/xopera-opera)

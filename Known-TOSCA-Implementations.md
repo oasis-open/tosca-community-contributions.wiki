@@ -127,7 +127,7 @@ Open-source framework for deploying and managing TOSCA applications with Docker
 
 * [TosKerizer](https://github.com/di-unipi-socc/toskeriser)
 
-# [totoska](https://github.com/Shishqa/totosca)
+# [totosca](https://github.com/Shishqa/totosca)
 A set of tools aimed to help you working with TOSCA.
 
 # [Turandot](https://turandot.puccini.cloud/)

@@ -2,7 +2,7 @@ The Following is a list of known TOSCA implementations that have been brought to
 
 Feel free to edit the list. Please keep the list in alphabetical order and conform to the style!
 
-# [AevooCloud (Beta)](https://git.cloud.aevoo.com)
+# [AevooCloud (Beta)](https://www.aevoo.fr/docs/TOSCA/Pr%C3%A9sentation)
 Distributed architecture in AevooCloud microservices
 
 # [Alien 4 Cloud](http://alien4cloud.github.io)

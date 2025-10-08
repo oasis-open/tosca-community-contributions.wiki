@@ -48,7 +48,7 @@ Infrastructure Manager (IM) is a tool that deploys complex and customized virtua
 # [Itential](https://www.itential.com/products/automation-platform/)
 Easily consume, transform, and federate any data or modeling language (YANG, YAML, JSON, and TOSCA), into JSON Schema for easily managing data for automations
 
-# [Khutulun](https://khutulun.puccini.cloud/)
+# [Khutulun](https://khutulun.org/)
 A distributed orchestrator for services that speaks TOSCA. Khutulun is a straightforward, flexible alternative to Kubernetes, Nomad, etc.
 
 # [MiCADOscale](https://micado-scale.eu/)

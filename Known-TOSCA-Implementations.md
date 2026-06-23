@@ -120,9 +120,9 @@ The following big picture comes from the [TOSCA Implementation Landscape](https:
 
 ![TOSCA Implementation Landscape](https://raw.githubusercontent.com/philippemerle/tosca-implementation-landscape/main/TOSCA-Implementation-Landscape.png)
 
-# [TOSCA toolbox](https://toscatoolbox.noprod-b.kmt.orange.com/)
+# [TOSCA toolbox](https://github.com/Orange-OpenSource/Cloudnet-TOSCA-toolbox)
 Allows for syntax and type checking of TOSCA service templates and generates UML and other diagrams from a TOSCA template.
-* [TOSCA toolbox Portal](https://toscatoolbox.orange.com/)
+
 * [TOSCA toolbox Github](https://github.com/Orange-OpenSource/Cloudnet-TOSCA-toolbox)
 
 # [TosKer](https://github.com/di-unipi-socc/tosker)
